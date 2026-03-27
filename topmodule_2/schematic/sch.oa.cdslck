@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      buet
+HostName                       cadence
+ProcessIdentifier              3230
+ProcessCreationTime_UTC        1774572350
+ProcessCreationTime_Readable   Fri Mar 27 06:45:50 2026 BDT
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /home/buet/mylib/topmodule_2/schematic/sch.oa.cdslck.dirlck
+TimeEditLocked                 Fri Mar 27 06:46:05 2026 BDT
